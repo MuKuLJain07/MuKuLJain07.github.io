@@ -1,758 +1,424 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mukul Jain | DevOps Engineer</title>
+  <meta name="description" content="Mukul Jain is a DevOps Engineer based in New Delhi, India. Explore his work with Kubernetes, GitOps, cloud infrastructure, and observability at DotPe.">
+  <meta name="theme-color" content="#fbfbf9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23191a1c'/%3E%3Cpath d='m8 12 8 8-8 8m12 0h12' fill='none' stroke='%23ff632e' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      "colors": {
-        "surface-container": "#122131",
-        "secondary-container": "#00a572",
-        "tertiary": "#c7d8f2",
-        "on-background": "#f1f5f9",
-        "error-container": "#93000a",
-        "primary-fixed-dim": "#45dfa4",
-        "surface-dim": "#051424",
-        "on-error": "#690005",
-        "primary-fixed": "#68fcbf",
-        "on-primary-fixed": "#002114",
-        "on-secondary-container": "#00311f",
-        "secondary-fixed-dim": "#4edea3",
-        "surface-tint": "#34d399",
-        "on-secondary": "#022c22",
-        "error": "#ffb4ab",
-        "tertiary-container": "#acbcd6",
-        "primary": "#34d399",
-        "surface-variant": "#1c2b3c",
-        "on-tertiary-fixed-variant": "#38485d",
-        "on-secondary-fixed": "#002113",
-        "background": "#0b111a",
-        "secondary-fixed": "#6ffbbe",
-        "surface": "#0c121c",
-        "tertiary-fixed": "#d3e4fe",
-        "on-primary": "#022c22",
-        "inverse-on-surface": "#233143",
-        "outline-variant": "#233044",
-        "on-primary-fixed-variant": "#005137",
-        "secondary": "#2dd4bf",
-        "inverse-surface": "#d4e4fa",
-        "on-surface": "#f1f5f9",
-        "on-tertiary": "#213145",
-        "tertiary-fixed-dim": "#b7c8e1",
-        "on-tertiary-container": "#3c4c61",
-        "surface-container-highest": "#1e2c3d",
-        "on-tertiary-fixed": "#0b1c30",
-        "on-secondary-fixed-variant": "#005236",
-        "outline": "#475569",
-        "on-error-container": "#ffdad6",
-        "surface-container-high": "#162332",
-        "surface-container-lowest": "#060a10",
-        "on-surface-variant": "#94a3b8",
-        "on-primary-container": "#022c22",
-        "surface-bright": "#2c3a4c",
-        "surface-container-low": "#0f1722",
-        "inverse-primary": "#006c4b",
-        "primary-container": "#10b981"
-      },
-      "borderRadius": {
-        "DEFAULT": "0.25rem",
-        "lg": "0.5rem",
-        "xl": "0.75rem",
-        "full": "9999px"
-      },
-      "spacing": {
-        "margin-desktop": "1.5rem",
-        "gutter-desktop": "1rem",
-        "margin": "1.25rem",
-        "gutter": "1rem",
-        "space-xs": "0.25rem",
-        "space-sm": "0.5rem",
-        "space-md": "0.75rem",
-        "space-lg": "1.25rem",
-        "space-xl": "2rem"
-      },
-      "fontFamily": {
-        "display": ["Geist", "system-ui", "sans-serif"],
-        "headline-lg": ["Geist", "system-ui", "sans-serif"],
-        "headline-md": ["Geist", "system-ui", "sans-serif"],
-        "headline-sm": ["Geist", "system-ui", "sans-serif"],
-        "body-lg": ["Geist", "system-ui", "sans-serif"],
-        "body-md": ["Geist", "system-ui", "sans-serif"],
-        "body-sm": ["Geist", "system-ui", "sans-serif"],
-        "mono-metric-lg": ["JetBrains Mono", "monospace"],
-        "mono-metric-md": ["JetBrains Mono", "monospace"],
-        "mono-label": ["JetBrains Mono", "monospace"]
-      },
-      "fontSize": {
-        "display": ["2.5rem", { "lineHeight": "3rem", "letterSpacing": "-0.03em", "fontWeight": "600" }],
-        "headline-lg": ["1.75rem", { "lineHeight": "2.25rem", "letterSpacing": "-0.02em", "fontWeight": "600" }],
-        "headline-md": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.015em", "fontWeight": "500" }],
-        "headline-sm": ["1rem", { "lineHeight": "1.5rem", "letterSpacing": "-0.01em", "fontWeight": "500" }],
-        "body-lg": ["1rem", { "lineHeight": "1.625rem", "letterSpacing": "-0.005em", "fontWeight": "400" }],
-        "body-md": ["0.875rem", { "lineHeight": "1.375rem", "letterSpacing": "0em", "fontWeight": "400" }],
-        "body-sm": ["0.75rem", { "lineHeight": "1.125rem", "letterSpacing": "0.005em", "fontWeight": "400" }],
-        "mono-metric-lg": ["1.75rem", { "lineHeight": "2rem", "letterSpacing": "-0.025em", "fontWeight": "600" }],
-        "mono-metric-md": ["1.125rem", { "lineHeight": "1.5rem", "letterSpacing": "-0.01em", "fontWeight": "500" }],
-        "mono-label": ["0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.06em", "fontWeight": "500" }]
-      }
-    }
-  }
-};</script></head><body class="bg-[#0b111a] font-body-md text-[#f1f5f9] antialiased selection:bg-emerald-500/20 selection:text-emerald-300"><header class="fixed top-0 left-0 right-0 z-50 bg-[#0c121c]/80 backdrop-blur-xl border-b border-white/[0.07]"><div class="h-16 w-full px-margin-desktop flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="MJ Terminal Monogram" class="h-8 w-auto object-contain opacity-90" src="https://lh3.googleusercontent.com/aida/AEtjO1XwUkPritLEgy6LGDqDT7g825GkJY6TzT8hy-Um4zFHkVkUCWCm-SA2D9YOLk4GSClboq10-cjDrvxgF40zAlKL42kYubzZ9_FhxSz71j_xZILVsrTCtET0xutk47I0KXty0dRUe7BI_2zrOAeD2QL4lyM1TNFYcDCz2jnH_fN2ilgCdBh2m8gJh10ZSl6-PE1LtWt66t9w1F9y4YvapZcTZP-bsbXvTQiZxaAy9Rh9uFan_i4LsFckdR9V"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-[#f1f5f9] tracking-tight font-semibold">Mukul Jain</span><span class="font-mono-label text-mono-label text-slate-400 uppercase tracking-wider">Cloud &amp; DevOps Platform</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-[#111925] border border-white/[0.06] ml-space-xs"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span></span><span class="font-body-sm text-body-sm text-emerald-400/90 font-medium">Available for Full-Time &amp; SRE Roles</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="text-[#f1f5f9] bg-[#162130] font-medium rounded-lg"><a aria-current="page" class="px-space-md py-space-xs transition-colors text-[#f1f5f9] bg-[#162130] border border-white/[0.06] font-medium rounded-lg" data-path="about" href="#">About</a><a class="px-space-md py-space-xs text-slate-400 font-body-md text-body-md hover:text-[#f1f5f9] hover:bg-[#162130]/60 transition-colors rounded-lg" data-path="impact-metrics" href="#impact-metrics">Impact</a><a class="px-space-md py-space-xs text-slate-400 font-body-md text-body-md hover:text-[#f1f5f9] hover:bg-[#162130]/60 transition-colors rounded-lg" data-path="experience" href="#experience">Experience</a><a class="px-space-md py-space-xs text-slate-400 font-body-md text-body-md hover:text-[#f1f5f9] hover:bg-[#162130]/60 transition-colors rounded-lg" data-path="projects" href="#projects">Projects</a><a class="px-space-md py-space-xs text-slate-400 font-body-md text-body-md hover:text-[#f1f5f9] hover:bg-[#162130]/60 transition-colors rounded-lg" data-path="tech-stack" href="#tech-stack">Skills</a><a class="px-space-md py-space-xs text-slate-400 font-body-md text-body-md hover:text-[#f1f5f9] hover:bg-[#162130]/60 transition-colors rounded-lg" data-path="contact" href="#contact">Contact</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center gap-space-xs px-space-md py-2 rounded-lg border border-white/[0.08] bg-[#111925] font-body-md text-body-md text-slate-200 hover:bg-[#182334] hover:text-[#f1f5f9] transition-colors" href="#"><span class="material-symbols-outlined text-[16px] text-slate-400">download</span><span>Resume</span></a><a class="inline-flex items-center justify-center px-space-md py-2 rounded-lg bg-emerald-500/90 text-emerald-950 font-body-md text-body-md font-semibold hover:bg-emerald-400 transition-colors shadow-sm" href="#contact"><span>Get in Touch</span></a><div class="w-8 h-8 rounded-full bg-[#182334] border border-white/[0.08] flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-emerald-400 text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-[#0b111a] min-h-screen"><div class="flex flex-col w-full text-[#f1f5f9]">
-<!-- Top Ambient Glow Accents (Calm & Understated) -->
-<div class="relative w-full overflow-hidden pointer-events-none">
-<div class="absolute -top-36 left-1/4 w-96 h-96 bg-emerald-500/[0.04] rounded-full blur-3xl"></div>
-<div class="absolute -top-24 right-1/4 w-[32rem] h-[32rem] bg-slate-700/[0.08] rounded-full blur-3xl"></div>
-</div>
-<!-- ========================================== -->
-<!-- 00 // HERO SECTION & LIVE TELEMETRY HUD   -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-xl"><!-- Top Recruiter Signal Pill -->
-<div class="flex flex-wrap items-center gap-space-sm">
-<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-[#111925] border border-emerald-500/20 shadow-sm">
-<span class="relative flex h-2 w-2">
-<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span>
-<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
-</span>
-<span class="font-body-sm text-body-sm text-emerald-300 font-semibold tracking-wide">Actively Interviewing</span>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400 flex items-center gap-1.5">
-<span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400/80"></span>
-    Open to Platform Engineering, DevOps &amp; Site Reliability Roles (Remote / Hybrid / On-site)
-  </span>
-</div>
-<!-- Main Typography & Executive Recruiter Card -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-<div class="lg:col-span-7 flex flex-col gap-space-md">
-<div class="flex flex-col">
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold uppercase tracking-widest mb-space-xs">Executive Engineering Profile</span>
-<h1 class="font-display text-display text-[#f1f5f9] tracking-tight leading-tight">
-        Mukul Jain
-      </h1>
-<p class="font-headline-lg text-headline-lg text-emerald-400 font-medium tracking-tight mt-1">
-        Cloud Platform &amp; DevOps Engineer
-      </p>
-</div>
-<p class="font-body-lg text-body-lg text-slate-300 max-w-2xl leading-relaxed">
-      Building reliable, scalable cloud infrastructure and high-velocity developer platforms. Helping fast-growing engineering teams ship faster, optimize cloud spend, and maintain resilient 99.99% system uptime.
-    </p>
-<!-- Primary Action Cluster -->
-<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
-<a class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-emerald-500/90 text-emerald-950 font-body-md text-body-md font-semibold hover:bg-emerald-400 transition-all shadow-sm" href="#contact">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-<span>Get in Touch</span>
-</a>
-<a class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-[#141d2b] border border-white/[0.08] hover:border-emerald-500/40 text-slate-200 hover:text-white font-body-md text-body-md transition-all" href="#experience">
-<span class="material-symbols-outlined text-[18px] text-emerald-400">work_history</span>
-<span>View Work Experience</span>
-</a>
-<div class="flex items-center gap-space-xs ml-0 sm:ml-space-xs">
-<a class="w-10 h-10 rounded-lg bg-[#111925] border border-white/[0.07] hover:border-slate-500 flex items-center justify-center text-slate-400 hover:text-slate-200 transition-colors" href="https://github.com" rel="noopener" target="_blank" title="GitHub">
-<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>
-</a>
-<a class="w-10 h-10 rounded-lg bg-[#111925] border border-white/[0.07] hover:border-slate-500 flex items-center justify-center text-slate-400 hover:text-slate-200 transition-colors" href="https://linkedin.com" rel="noopener" target="_blank" title="LinkedIn">
-<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
-</a>
-</div>
-</div>
-</div>
-<!-- Executive At-a-Glance Recruiter Card -->
-<div class="lg:col-span-5 w-full">
-<div class="rounded-lg bg-[#101724] border border-white/[0.08] shadow-lg p-space-lg flex flex-col gap-space-md">
-<div class="flex items-center justify-between pb-space-xs border-b border-white/[0.06]">
-<div class="flex items-center gap-space-xs">
-<span class="material-symbols-outlined text-emerald-400 text-[20px]">badge</span>
-<h3 class="font-headline-sm text-headline-sm text-[#f1f5f9] font-semibold">Candidate at a Glance</h3>
-</div>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-mono-label text-mono-label font-medium">Verified Track Record</span>
-</div>
-<div class="flex flex-col gap-space-sm">
-<div class="p-space-sm rounded bg-[#141e2e] border border-white/[0.05] flex flex-col gap-0.5">
-<span class="font-mono-label text-[10px] text-slate-400 uppercase tracking-wider">Current Role</span>
-<span class="font-headline-sm text-headline-sm text-[#f1f5f9] font-medium">DevOps Engineer at Dotpe</span>
-<span class="text-body-sm text-slate-400">Scaling cloud infrastructure across tier-1 fintech microservices</span>
-</div>
-<div class="p-space-sm rounded bg-[#141e2e] border border-white/[0.05] flex flex-col gap-0.5">
-<span class="font-mono-label text-[10px] text-slate-400 uppercase tracking-wider">Core Focus</span>
-<span class="font-body-md text-body-md text-emerald-300 font-medium">AWS Cloud · Kubernetes · GitOps &amp; CI/CD · AI Observability</span>
-</div>
-<div class="grid grid-cols-3 gap-space-xs">
-<div class="p-2 rounded bg-[#141e2e] border border-white/[0.05] text-center">
-<span class="font-headline-sm text-headline-sm text-emerald-300 font-bold block">$7k+</span>
-<span class="text-[10px] text-slate-400 leading-tight block mt-0.5">Annual Savings</span>
-</div>
-<div class="p-2 rounded bg-[#141e2e] border border-white/[0.05] text-center">
-<span class="font-headline-sm text-headline-sm text-emerald-300 font-bold block">30k+</span>
-<span class="text-[10px] text-slate-400 leading-tight block mt-0.5">Domains Scaled</span>
-</div>
-<div class="p-2 rounded bg-[#141e2e] border border-white/[0.05] text-center">
-<span class="font-headline-sm text-headline-sm text-emerald-300 font-bold block">99.99%</span>
-<span class="text-[10px] text-slate-400 leading-tight block mt-0.5">Production Uptime</span>
-</div>
-</div>
-<div class="p-space-sm rounded bg-[#141e2e] border border-white/[0.05] flex items-center justify-between text-body-sm">
-<div class="flex items-center gap-1.5 text-slate-400">
-<span class="material-symbols-outlined text-[16px] text-emerald-400">verified</span>
-<span>AWS &amp; Meta Certified Specialist</span>
-</div>
-<span class="text-emerald-300 font-medium">Dual Credentials</span>
-</div>
-</div>
-</div>
-</div>
-</div></section>
-<!-- ========================================== -->
-<!-- 01 // KEY METRICS & PRODUCTION IMPACT      -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg" id="impact-metrics"><div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">01 // BUSINESS IMPACT &amp; KEY ACHIEVEMENTS</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-      Proven Engineering Results in Production
-    </h2>
-</div>
-<p class="font-body-md text-body-md text-slate-400 max-w-md text-right md:text-left">
-    Direct metrics demonstrating cost optimization, high availability, and operational velocity.
-  </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop">
-<!-- Card 1: Cloud Cost Optimization -->
-<div class="lg:col-span-7 rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-sm">
-<div class="flex items-center justify-between">
-<span class="font-mono-label text-mono-label text-slate-400 uppercase tracking-wider">CLOUD COST OPTIMIZATION</span>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-body-sm text-body-sm font-medium">Direct ROI</span>
-</div>
-<div class="flex items-baseline gap-space-sm my-1">
-<span class="font-headline-lg text-headline-lg text-emerald-300 font-bold tracking-tight">$7,000+ Saved Annually</span>
-</div>
-<p class="font-body-md text-body-md text-slate-300 leading-relaxed">
-        Architected an asynchronous Kafka event buffering layer that compressed high-frequency continuous writes into batched Parquet files, slashing expensive cloud API requests by 99.9% while increasing system fault-tolerance.
-      </p>
-<div class="p-space-sm rounded bg-[#0d141e] border border-white/[0.05] flex items-center justify-between text-body-sm mt-2">
-<span class="text-slate-400">S3 API Operations Reduced</span>
-<span class="text-emerald-300 font-medium">From 14M/month → 14k/month</span>
-</div>
-</div>
-<div class="flex flex-wrap gap-1.5 mt-space-md pt-space-sm border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Cost Architecture</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS S3</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Kafka Streaming</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Go Microservices</span>
-</div>
-</div>
-<!-- Card 2: Infrastructure Scale -->
-<div class="lg:col-span-5 rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-sm">
-<div class="flex items-center justify-between">
-<span class="font-mono-label text-mono-label text-slate-400 uppercase tracking-wider">INFRASTRUCTURE MODERNIZATION</span>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-body-sm text-body-sm font-medium">-52% Server Memory</span>
-</div>
-<div class="flex items-baseline gap-space-xs my-1">
-<span class="font-headline-lg text-headline-lg text-emerald-300 font-bold tracking-tight">30,000+ Domains Scaled</span>
-</div>
-<p class="font-body-md text-body-md text-slate-300 leading-relaxed">
-        Migrated high-traffic multi-tenant client storefronts to modern Caddy v2 reverse proxies with dynamic Redis TLS cert automation, delivering zero-downtime certificate renewal and 52% reduction in memory footprint.
-      </p>
-</div>
-<div class="flex flex-wrap gap-1.5 mt-space-md pt-space-sm border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Caddy v2</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Kubernetes Ingress</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Automated TLS</span>
-</div>
-</div>
-<!-- Card 3: Reliability & Zero Downtime -->
-<div class="lg:col-span-5 rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-sm">
-<div class="flex items-center justify-between">
-<span class="font-mono-label text-mono-label text-slate-400 uppercase tracking-wider">RELIABILITY &amp; SCALABILITY</span>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-body-sm text-body-sm font-medium">100% Availability</span>
-</div>
-<div class="flex items-baseline gap-space-xs my-1">
-<span class="font-headline-lg text-headline-lg text-emerald-300 font-bold tracking-tight">Zero Downtime Deployments</span>
-</div>
-<p class="font-body-md text-body-md text-slate-300 leading-relaxed">
-        Executed seamless major Kubernetes version upgrades across live production clusters using Karpenter blue/green node groups and pod disruption budgets without interrupting daily business operations.
-      </p>
-</div>
-<div class="flex flex-wrap gap-1.5 mt-space-md pt-space-sm border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS EKS</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Karpenter</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Zero Downtime Strategy</span>
-</div>
-</div>
-<!-- Card 4: Incident Recovery Speed -->
-<div class="lg:col-span-7 rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-sm">
-<div class="flex items-center justify-between">
-<span class="font-mono-label text-mono-label text-slate-400 uppercase tracking-wider">AI &amp; INCIDENT AUTOMATION</span>
-<span class="px-space-xs py-0.5 rounded bg-slate-700/30 border border-slate-600/40 text-slate-300 font-body-sm text-body-sm font-medium">80% Faster MTTR</span>
-</div>
-<div class="flex items-baseline gap-space-xs my-1">
-<span class="font-headline-lg text-headline-lg text-emerald-300 font-bold tracking-tight">&lt; 2 Mins Incident Recovery</span>
-</div>
-<p class="font-body-md text-body-md text-slate-300 leading-relaxed">
-        Developed an autonomous AI-assisted incident copilot integrating AWS Bedrock and log indices via FastMCP. Enables on-call engineering teams to diagnose production crashloops and database locks within minutes.
-      </p>
-<div class="p-space-xs rounded bg-[#0d141e] border border-white/[0.05] flex items-center justify-between text-body-sm mt-1">
-<span class="text-slate-400">Impact: Automated Slack triage briefs for on-call engineers</span>
-<span class="text-emerald-300 font-medium">99.8% Analysis Accuracy</span>
-</div>
-</div>
-<div class="flex flex-wrap gap-1.5 mt-space-md pt-space-sm border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS Bedrock</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">OpenSearch</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Site Reliability Engineering</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Python</span>
-</div>
-</div>
-</div></section>
-<!-- ========================================== -->
-<!-- 02 // WORK EXPERIENCE & TIMELINE           -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg" id="experience"><div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">02 // WORK EXPERIENCE &amp; LEADERSHIP</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-      Production Systems Experience
-    </h2>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400">Continuous Production Track Record</span>
-</div>
-<div class="relative pl-6 sm:pl-8 border-l border-white/[0.08] space-y-space-xl ml-2">
-<!-- Role 1: Dotpe -->
-<div class="relative group">
-<span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-400 border-4 border-[#0b111a] ring-2 ring-emerald-400/30"></span>
-<div class="rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-colors flex flex-col gap-space-md">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
-<div class="flex flex-col">
-<div class="flex items-center gap-space-sm">
-<h3 class="font-headline-md text-headline-md text-[#f1f5f9] font-semibold">Dotpe Pvt. Ltd.</h3>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-body-sm text-body-sm font-medium">Current Role</span>
-</div>
-<span class="font-body-md text-body-md text-emerald-300/90 font-medium">DevOps Engineer · Platform &amp; Cloud Infrastructure</span>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400 px-space-sm py-1 rounded bg-[#182334] border border-white/[0.06]">
-          2024 — Present · Gurugram, India (Hybrid)
-        </span>
-</div>
-<ul class="space-y-space-xs text-slate-300 font-body-md text-body-md leading-relaxed list-disc list-inside">
-<li>Scaled and maintained resilient Kubernetes architecture across AWS multi-zone infrastructure serving millions of active e-commerce users with 99.99% uptime.</li>
-<li>Spearheaded GitOps CI/CD adoption using ArgoCD, reducing deployment lead times by 40% and eliminating manual staging misconfigurations.</li>
-<li>Engineered real-time observability pipelines with Prometheus &amp; Grafana, cutting redundant alert noise by 65% for the on-call engineering team.</li>
-<li>Integrated AI capabilities (AWS Bedrock) into platform monitoring workflows to accelerate incident root-cause analysis and recovery.</li>
-</ul>
-<div class="flex flex-wrap items-center gap-space-xs pt-space-xs border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm text-slate-400 font-medium">Core Tech:</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-emerald-300">AWS EKS</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">ArgoCD</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Helm</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Prometheus &amp; Grafana</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS Bedrock</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Terraform</span>
-</div>
-</div>
-</div>
-<!-- Role 2: Short Hills Tech -->
-<div class="relative group">
-<span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#1e2a3c] border-4 border-[#0b111a] ring-1 ring-slate-600"></span>
-<div class="rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-colors flex flex-col gap-space-md">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
-<div class="flex flex-col">
-<div class="flex items-center gap-space-sm">
-<h3 class="font-headline-md text-headline-md text-[#f1f5f9] font-semibold">Short Hills Tech</h3>
-<span class="px-space-xs py-0.5 rounded bg-[#182334] border border-white/[0.06] text-slate-400 font-body-sm text-body-sm">Completed</span>
-</div>
-<span class="font-body-md text-body-md text-slate-400">Software Engineer Trainee · Applied AI Systems</span>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400 px-space-sm py-1 rounded bg-[#182334] border border-white/[0.06]">
-          2023 — 2024 · Noida, India
-        </span>
-</div>
-<ul class="space-y-space-xs text-slate-300 font-body-md text-body-md leading-relaxed list-disc list-inside">
-<li>Built internal AI-powered document search and retrieval pipelines using Python, LLM APIs, and vector chunking in ChromaDB.</li>
-<li>Containerized microservices via multi-stage Docker builds, decreasing cold-start deployment latencies by 38% on staging ECS clusters.</li>
-<li>Collaborated with cross-functional teams to streamline developer staging environments and built interactive analytical dashboards.</li>
-</ul>
-<div class="flex flex-wrap items-center gap-space-xs pt-space-xs border-t border-white/[0.06]">
-<span class="font-body-sm text-body-sm text-slate-400 font-medium">Core Tech:</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-emerald-300">Python</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Docker</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">OpenAI / Gemini APIs</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Vector Databases</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Streamlit</span>
-</div>
-</div>
-</div>
-</div></section>
-<!-- ========================================== -->
-<!-- 03 // FEATURED PROJECTS & SYSTEMS          -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg" id="projects"><div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">03 // KEY PROJECTS &amp; PLATFORMS</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-      Production Engineering Portfolio
-    </h2>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400">Full-Stack Cloud &amp; AI Implementations</span>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-desktop">
-<!-- Project 1: Trading Journal SaaS -->
-<div class="rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-md">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-space-xs">
-<span class="material-symbols-outlined text-emerald-400 text-[20px]">query_stats</span>
-<span class="font-body-md text-body-md text-[#f1f5f9] font-semibold">Full-Stack SaaS Platform</span>
-</div>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 text-emerald-300 font-body-sm text-body-sm font-medium border border-emerald-500/20">Live in Production</span>
-</div>
-<div>
-<h3 class="font-headline-md text-headline-md text-[#f1f5f9] font-semibold group-hover:text-emerald-300 transition-colors">
-          Trading Journal SaaS &amp; Observability Pipeline
-        </h3>
-<p class="font-body-md text-body-md text-slate-300 mt-2 leading-relaxed">
-          Full-featured financial tracking platform built with Node.js, MongoDB, and AWS serverless alerting with payment integration. Engineered with idempotent transaction processing to eliminate billing discrepancies under peak loads.
-        </p>
-</div>
-<div class="rounded bg-[#0d141e] p-space-sm border border-white/[0.05] space-y-2 text-body-sm">
-<div class="flex items-center justify-between">
-<span class="text-slate-400">Architecture Highlights:</span>
-<span class="text-[#f1f5f9] font-medium">CloudWatch → SNS → AWS Lambda</span>
-</div>
-<div class="grid grid-cols-2 gap-space-xs pt-1 border-t border-white/[0.05] text-body-sm">
-<div>
-<span class="text-slate-400">Service Uptime:</span>
-<span class="text-emerald-300 font-semibold ml-1">99.98%</span>
-</div>
-<div class="text-right">
-<span class="text-slate-400">Webhook Loss:</span>
-<span class="text-emerald-300 font-semibold ml-1">0.00%</span>
-</div>
-</div>
-</div>
-<div class="flex flex-wrap gap-1.5">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">React</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Node.js</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">MongoDB</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS Lambda</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Razorpay API</span>
-</div>
-</div>
-<div class="flex items-center gap-space-sm pt-space-md mt-space-md border-t border-white/[0.06]">
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-emerald-400 hover:text-emerald-300 font-medium" href="#">
-<span>Live Demo</span>
-<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
-</a>
-<span class="text-slate-600">/</span>
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-slate-400 hover:text-slate-200" href="#">
-<span>Architecture Overview</span>
-</a>
-<span class="text-slate-600">/</span>
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-slate-400 hover:text-slate-200" href="https://github.com" rel="noopener" target="_blank">
-<span>GitHub Source</span>
-</a>
-</div>
-</div>
-<!-- Project 2: Agentic AI RCA Bot -->
-<div class="rounded-lg bg-[#111925] p-space-lg border border-white/[0.07] hover:border-emerald-500/30 transition-all flex flex-col justify-between group">
-<div class="flex flex-col gap-space-md">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-space-xs">
-<span class="material-symbols-outlined text-emerald-400 text-[20px]">smart_toy</span>
-<span class="font-body-md text-body-md text-[#f1f5f9] font-semibold">AI Platform Engineering</span>
-</div>
-<span class="px-space-xs py-0.5 rounded bg-emerald-500/10 text-emerald-300 font-body-sm text-body-sm font-medium border border-emerald-500/20">MCP Integration</span>
-</div>
-<div>
-<h3 class="font-headline-md text-headline-md text-[#f1f5f9] font-semibold group-hover:text-emerald-300 transition-colors">
-          AI-Powered Incident Response Assistant
-        </h3>
-<p class="font-body-md text-body-md text-slate-300 mt-2 leading-relaxed">
-          Smart on-call assistant integrating LLM reasoning to diagnose cloud errors, inspect container logs, and deliver instant, actionable summaries directly to engineering Slack channels.
-        </p>
-</div>
-<div class="rounded bg-[#0d141e] p-space-sm border border-white/[0.05] space-y-2 text-body-sm">
-<div class="flex items-center justify-between">
-<span class="text-slate-400">Model &amp; Protocol:</span>
-<span class="text-[#f1f5f9] font-medium">Claude 3.5 Sonnet + OpenSearch FastMCP</span>
-</div>
-<div class="grid grid-cols-2 gap-space-xs pt-1 border-t border-white/[0.05] text-body-sm">
-<div>
-<span class="text-slate-400">Triage Speedup:</span>
-<span class="text-emerald-300 font-semibold ml-1">80% Less Time</span>
-</div>
-<div class="text-right">
-<span class="text-slate-400">Summary Accuracy:</span>
-<span class="text-emerald-300 font-semibold ml-1">98.4%</span>
-</div>
-</div>
-</div>
-<div class="flex flex-wrap gap-1.5">
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">AWS Bedrock</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">FastMCP</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">OpenSearch</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Slack Webhooks</span>
-<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-[#182334] text-slate-300">Python</span>
-</div>
-</div>
-<div class="flex items-center gap-space-sm pt-space-md mt-space-md border-t border-white/[0.06]">
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-emerald-400 hover:text-emerald-300 font-medium" href="#">
-<span>Documentation</span>
-<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
-</a>
-<span class="text-slate-600">/</span>
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-slate-400 hover:text-slate-200" href="#">
-<span>Workflow Diagram</span>
-</a>
-<span class="text-slate-600">/</span>
-<a class="inline-flex items-center gap-1 font-body-sm text-body-sm text-slate-400 hover:text-slate-200" href="https://github.com" rel="noopener" target="_blank">
-<span>GitHub Source</span>
-</a>
-</div>
-</div>
-</div></section>
-<!-- ========================================== -->
-<!-- 04 // INTERACTIVE TECH STACK RADAR         -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg" id="tech-stack"><div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">04 // SKILLS &amp; TECHNICAL CAPABILITIES</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-      Core Toolchain &amp; Engineering Skills
-    </h2>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400">Organized by Professional Competency</span>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
-<!-- Domain 1: Cloud & Containers -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between pb-space-xs border-b border-white/[0.06] mb-space-sm">
-<span class="font-headline-sm text-headline-sm text-emerald-400 font-semibold">Cloud &amp; Infrastructure</span>
-<span class="material-symbols-outlined text-emerald-400 text-[18px]">cloud</span>
-</div>
-<ul class="space-y-space-xs font-body-sm text-body-sm text-slate-300">
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">AWS (EKS, EC2, S3, IAM, VPC)</span><span class="text-emerald-300 text-[10px] font-semibold">Expert</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Kubernetes &amp; Helm</span><span class="text-emerald-300 text-[10px] font-semibold">Advanced</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Docker &amp; Containerization</span><span class="text-emerald-300 text-[10px] font-semibold">Advanced</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Karpenter Autoscaler</span><span class="text-emerald-300 text-[10px] font-semibold">Proficient</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Cloud Cost Optimization</span><span class="text-emerald-300 text-[10px] font-semibold">Proven ROI</span></li>
-</ul>
-</div>
-<div class="mt-space-md pt-space-xs border-t border-white/[0.05] text-body-sm text-slate-400">
-      Focus: Multi-tenant resilient cloud architecture
-    </div>
-</div>
-<!-- Domain 2: CI/CD & Automation -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between pb-space-xs border-b border-white/[0.06] mb-space-sm">
-<span class="font-headline-sm text-headline-sm text-emerald-400 font-semibold">CI/CD &amp; GitOps</span>
-<span class="material-symbols-outlined text-emerald-400 text-[18px]">sync_alt</span>
-</div>
-<ul class="space-y-space-xs font-body-sm text-body-sm text-slate-300">
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">ArgoCD GitOps Workflows</span><span class="text-emerald-300 text-[10px] font-semibold">Core</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">GitHub Actions Pipelines</span><span class="text-emerald-300 text-[10px] font-semibold">Active</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Terraform IaC</span><span class="text-emerald-300 text-[10px] font-semibold">Declarative</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">GitLab CI &amp; Jenkins</span><span class="text-slate-400 text-[10px]">Proficient</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Automated Release Cadence</span><span class="text-emerald-300 text-[10px] font-semibold">Practiced</span></li>
-</ul>
-</div>
-<div class="mt-space-md pt-space-xs border-t border-white/[0.05] text-body-sm text-slate-400">
-      Focus: Automated, repeatable zero-touch deployments
-    </div>
-</div>
-<!-- Domain 3: Observability & Reliability -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between pb-space-xs border-b border-white/[0.06] mb-space-sm">
-<span class="font-headline-sm text-headline-sm text-slate-200 font-semibold">Observability &amp; Reliability</span>
-<span class="material-symbols-outlined text-slate-300 text-[18px]">monitoring</span>
-</div>
-<ul class="space-y-space-xs font-body-sm text-body-sm text-slate-300">
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Prometheus &amp; Alertmanager</span><span class="text-emerald-300 text-[10px] font-semibold">Advanced</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Grafana Dashboard Design</span><span class="text-emerald-300 text-[10px] font-semibold">Advanced</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">OpenSearch &amp; Filebeat</span><span class="text-emerald-300 text-[10px] font-semibold">Centralized</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Apache Kafka Streams</span><span class="text-emerald-300 text-[10px] font-semibold">Streaming</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Incident Management (PagerDuty)</span><span class="text-emerald-300 text-[10px] font-semibold">SRE</span></li>
-</ul>
-</div>
-<div class="mt-space-md pt-space-xs border-t border-white/[0.05] text-body-sm text-slate-400">
-      Focus: Proactive alerting &amp; sub-second anomaly detection
-    </div>
-</div>
-<!-- Domain 4: Software & Collaboration -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between pb-space-xs border-b border-white/[0.06] mb-space-sm">
-<span class="font-headline-sm text-headline-sm text-slate-200 font-semibold">Code &amp; Soft Skills</span>
-<span class="material-symbols-outlined text-slate-300 text-[18px]">code</span>
-</div>
-<ul class="space-y-space-xs font-body-sm text-body-sm text-slate-300">
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Python (Boto3, Automation)</span><span class="text-emerald-300 text-[10px] font-semibold">Proficient</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Bash &amp; Linux Internals</span><span class="text-emerald-300 text-[10px] font-semibold">Core</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Go &amp; Node.js Microservices</span><span class="text-slate-400 text-[10px]">Proficient</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Agile / Scrum &amp; Jira</span><span class="text-emerald-300 text-[10px] font-semibold">Practiced</span></li>
-<li class="flex items-center justify-between p-1.5 rounded bg-[#0d141e] border border-white/[0.03]"><span class="text-slate-200 font-medium">Cross-Team Collaboration</span><span class="text-emerald-300 text-[10px] font-semibold">Leadership</span></li>
-</ul>
-</div>
-<div class="mt-space-md pt-space-xs border-t border-white/[0.05] text-body-sm text-slate-400">
-      Focus: High-velocity teamwork &amp; developer productivity
-    </div>
-</div>
-</div></section>
-<!-- ========================================== -->
-<!-- 05 // CERTIFICATIONS & CREDENTIALS         -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg">
-<div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">05 // ACCREDITATION &amp; EDUCATION</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-          Formal Credentials &amp; Specializations
-        </h2>
-</div>
-<span class="font-mono-label text-mono-label text-slate-400">Validated Cloud Engineering Knowledge</span>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
-<!-- Credential 1 -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] hover:border-emerald-500/30 transition-colors flex flex-col justify-between gap-space-sm">
-<div class="flex items-start gap-space-sm">
-<div class="w-10 h-10 rounded bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-emerald-400 text-[22px]">verified</span>
-</div>
-<div>
-<h4 class="font-headline-sm text-headline-sm text-[#f1f5f9] font-semibold leading-tight">
-              AWS Certified Developer
-            </h4>
-<span class="font-mono-label text-mono-label text-emerald-300">Associate Level · AWS</span>
-<p class="font-body-sm text-body-sm text-slate-300 mt-1">
-              Cloud architecture, serverless orchestrations, IAM roles, and decoupled event architectures.
-            </p>
-</div>
-</div>
-<div class="pt-space-xs border-t border-white/[0.06] flex items-center justify-between font-mono-label text-mono-label text-slate-400">
-<span>AMAZON WEB SERVICES</span>
-<span class="text-emerald-400">VERIFIED ↗</span>
-</div>
-</div>
-<!-- Credential 2 -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] hover:border-emerald-500/30 transition-colors flex flex-col justify-between gap-space-sm">
-<div class="flex items-start gap-space-sm">
-<div class="w-10 h-10 rounded bg-[#182334] border border-white/[0.06] flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-emerald-400 text-[22px]">developer_mode</span>
-</div>
-<div>
-<h4 class="font-headline-sm text-headline-sm text-[#f1f5f9] font-semibold leading-tight">
-              Meta Back-End Developer
-            </h4>
-<span class="font-mono-label text-mono-label text-slate-300">Specialization · Meta</span>
-<p class="font-body-sm text-body-sm text-slate-300 mt-1">
-              Microservices architectures, relational database indexing, API rate limiting, and defensive design.
-            </p>
-</div>
-</div>
-<div class="pt-space-xs border-t border-white/[0.06] flex items-center justify-between font-mono-label text-mono-label text-slate-400">
-<span>COURSERA / META</span>
-<span class="text-emerald-400">VERIFIED ↗</span>
-</div>
-</div>
-<!-- Credential 3 -->
-<div class="rounded-lg bg-[#111925] p-space-md border border-white/[0.07] hover:border-emerald-500/30 transition-colors flex flex-col justify-between gap-space-sm">
-<div class="flex items-start gap-space-sm">
-<div class="w-10 h-10 rounded bg-[#182334] border border-white/[0.06] flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-slate-300 text-[22px]">school</span>
-</div>
-<div>
-<h4 class="font-headline-sm text-headline-sm text-[#f1f5f9] font-semibold leading-tight">
-              B.Tech in Computer Science (AI)
-            </h4>
-<span class="font-mono-label text-mono-label text-slate-400">G.L. Bajaj Inst. of Tech &amp; Mgmt</span>
-<p class="font-body-sm text-body-sm text-slate-300 mt-1">
-              Graduated with First Class with Distinction. Core focus on distributed operating systems and AI algorithms.
-            </p>
-</div>
-</div>
-<div class="pt-space-xs border-t border-white/[0.06] flex items-center justify-between font-mono-label text-mono-label text-slate-400">
-<span>AKTU UNIVERSITY</span>
-<span class="text-slate-300 font-medium">DISTINCTION</span>
-</div>
-</div>
-</div>
-</section>
-<!-- ========================================== -->
-<!-- 06 // TERMINAL GET IN TOUCH (CONTACT)      -->
-<!-- ========================================== -->
-<section class="w-full px-margin-desktop py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg mb-space-xl" id="contact"><div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/[0.07] pb-space-sm gap-space-xs">
-<div>
-<span class="font-mono-label text-mono-label text-emerald-400/90 font-semibold tracking-widest uppercase">06 // RECRUITER &amp; HIRING INQUIRIES</span>
-<h2 class="font-headline-lg text-headline-lg text-[#f1f5f9] tracking-tight font-semibold mt-1">
-      Let's Connect &amp; Discuss Opportunities
-    </h2>
-</div>
-<span class="font-body-sm text-body-sm text-slate-400">Direct Line to Mukul Jain</span>
-</div>
-<div class="rounded-lg bg-[#101724] border border-white/[0.08] shadow-lg p-space-lg flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs max-w-3xl">
-<h3 class="font-headline-md text-headline-md text-[#f1f5f9] font-semibold">Open to High-Impact Platform &amp; SRE Roles</h3>
-<p class="font-body-lg text-body-lg text-slate-300 leading-relaxed">
-      I am actively exploring Platform Engineering, DevOps, and Site Reliability roles. Whether you have an open team position, a confidential search, or want to discuss engineering strategy, I would love to hear from you.
-    </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
-<div class="p-space-md rounded-lg bg-[#141e2e] border border-white/[0.05] flex flex-col gap-1">
-<span class="font-mono-label text-[10px] text-slate-400 uppercase tracking-wider">Direct Email</span>
-<a class="font-body-md text-body-md text-emerald-300 hover:text-emerald-200 hover:underline font-medium" href="mailto:mukulj2018@gmail.com">
-        mukulj2018@gmail.com
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-up-right" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+      <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.57.1.78-.25.78-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.16 1.18A11 11 0 0 1 12 6.32c.97 0 1.94.13 2.86.39 2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.2 1.5h17.6a1.7 1.7 0 0 1 1.7 1.7v17.6a1.7 1.7 0 0 1-1.7 1.7H3.2a1.7 1.7 0 0 1-1.7-1.7V3.2a1.7 1.7 0 0 1 1.7-1.7Zm1.54 8h3.12v9.85H4.74ZM6.3 4.61a1.82 1.82 0 1 0 0 3.64 1.82 1.82 0 0 0 0-3.64ZM9.9 9.5h2.99v1.35h.04c.42-.8 1.44-1.64 2.96-1.64 3.16 0 3.75 2.04 3.75 4.74v5.4h-3.12v-4.79c0-1.14-.02-2.61-1.59-2.61-1.6 0-1.91 1.24-1.91 2.53v4.87H9.9Z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="monogram" href="#about" aria-label="Mukul Jain, home">
+        <svg width="58" height="30" viewBox="0 0 58 30" aria-hidden="true">
+          <path fill="currentColor" d="M1 28V2h6.8L15 14.2 22.2 2H29v26h-6.6V12.7l-7 11.3h-.8l-7-11.3V28Zm30-8.6h6.4c.2 2.2 1.2 3.2 3 3.2 2 0 2.9-1.2 2.9-3.6V2H50v17c0 6.2-3.5 9.6-9.7 9.6-5.6 0-9-3.3-9.3-9.2Z"/>
+          <circle cx="54.5" cy="25" r="3.5" fill="var(--accent)"/>
+        </svg>
       </a>
-<span class="text-body-sm text-slate-400 mt-1 flex items-center gap-1.5">
-<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-        Response time: within 24 hours
-      </span>
-</div>
-<div class="p-space-md rounded-lg bg-[#141e2e] border border-white/[0.05] flex flex-col gap-1">
-<span class="font-mono-label text-[10px] text-slate-400 uppercase tracking-wider">Location &amp; Work Model</span>
-<span class="font-body-md text-body-md text-[#f1f5f9] font-medium">New Delhi / NCR, India</span>
-<span class="text-body-sm text-slate-400 mt-1">Open to Remote, Hybrid, &amp; Relocation</span>
-</div>
-<div class="p-space-md rounded-lg bg-[#141e2e] border border-white/[0.05] flex flex-col gap-1">
-<span class="font-mono-label text-[10px] text-slate-400 uppercase tracking-wider">Current Availability</span>
-<span class="font-body-md text-body-md text-emerald-300 font-medium">Available Immediately / Notice Negotiable</span>
-<span class="text-body-sm text-slate-400 mt-1">Full-Time Roles &amp; Select Advisory</span>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-space-sm pt-space-sm border-t border-white/[0.06]">
-<a class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-emerald-500/90 text-emerald-950 font-body-md text-body-md font-semibold hover:bg-emerald-400 transition-all shadow-sm" href="mailto:mukulj2018@gmail.com?subject=Platform%20Engineering%20Role%20Discussion">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-<span>Send an Email</span>
-</a>
-<a class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-[#141d2b] border border-white/[0.08] hover:border-emerald-500/40 text-slate-200 hover:text-white font-body-md text-body-md transition-colors" href="mailto:mukulj2018@gmail.com?subject=Schedule%20Introductory%20Call">
-<span class="material-symbols-outlined text-[18px] text-emerald-400">calendar_month</span>
-<span>Schedule a Quick Call</span>
-</a>
-<a class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-[#141d2b] border border-white/[0.06] hover:border-slate-500 text-slate-300 hover:text-[#f1f5f9] font-body-sm text-body-sm transition-colors ml-auto" href="https://linkedin.com" rel="noopener" target="_blank">
-<span class="material-symbols-outlined text-[16px]">open_in_new</span>
-<span>View LinkedIn Profile</span>
-</a>
-</div>
-</div></section>
-<!-- Interactive Terminal & State JavaScript -->
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // Smooth anchor scrolling behavior
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-          const target = document.querySelector(this.getAttribute('href'));
-          if (target) {
-            e.preventDefault();
-            target.scrollIntoView({
-              behavior: 'smooth',
-              block: 'start'
-            });
-          }
-        });
-      });
+
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="button resume" href="Mukul-Jain-Resume.pdf" download>
+        Resume
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+        </svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="about" class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="location">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5.8-8 12-8 12S4 15.8 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.8"/>
+          </svg>
+          New Delhi, India
+        </p>
+        <h1 id="name">Mukul Jain<span>.</span></h1>
+        <p class="role">DevOps Engineer</p>
+        <p class="summary">I build and manage cloud infrastructure at <strong>DotPe</strong>, from Kubernetes clusters and GitOps pipelines to monitoring and alerting systems.</p>
+        <div class="actions">
+          <a class="button primary" href="mailto:mukulj2018@gmail.com">
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+            Get in touch
+          </a>
+          <a class="button social" href="https://github.com/MuKuLJain07" aria-label="GitHub profile">
+            <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+          </a>
+          <a class="button social" href="https://www.linkedin.com/in/mukul-jain-412147220/" aria-label="LinkedIn profile">
+            <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>
+          </a>
+        </div>
+        <p class="print-contact">New Delhi, India · <a href="mailto:mukulj2018@gmail.com">mukulj2018@gmail.com</a> ·
+          <a href="https://github.com/MuKuLJain07">github.com/MuKuLJain07</a> ·
+          <a href="https://www.linkedin.com/in/mukul-jain-412147220/">LinkedIn</a>
+        </p>
+      </div>
+
+      <svg class="infrastructure" viewBox="0 0 580 480" fill="none" stroke="#222321" stroke-width="1.75"
+           stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse" x="26" y="8">
+            <path d="M0 0 88 44M0 44 88 0" stroke="#c6c6be" stroke-width=".8"/>
+          </pattern>
+          <radialGradient id="fade">
+            <stop offset=".48" stop-color="white"/>
+            <stop offset="1" stop-color="white" stop-opacity="0"/>
+          </radialGradient>
+          <mask id="grid-mask">
+            <ellipse cx="290" cy="248" rx="308" ry="242" fill="url(#fade)" stroke="none"/>
+          </mask>
+          <linearGradient id="case">
+            <stop stop-color="#dfdfdb"/>
+            <stop offset=".03" stop-color="#f5f5f2"/>
+            <stop offset=".46" stop-color="#f2f2ee"/>
+            <stop offset=".51" stop-color="#e3e3de"/>
+            <stop offset=".98" stop-color="#d7d7d2"/>
+            <stop offset="1" stop-color="#c8c8c3"/>
+          </linearGradient>
+          <linearGradient id="orange-case">
+            <stop stop-color="#eb4b16"/>
+            <stop offset=".04" stop-color="#ff6937"/>
+            <stop offset=".47" stop-color="#ff6028"/>
+            <stop offset=".53" stop-color="#f44a10"/>
+            <stop offset="1" stop-color="#ed480f"/>
+          </linearGradient>
+          <pattern id="hatching" width="4" height="4" patternUnits="userSpaceOnUse">
+            <path d="m0 4 4-4" stroke-width=".6"/>
+          </pattern>
+          <filter id="soft-shadow" x="-30%" y="-50%" width="160%" height="200%">
+            <feGaussianBlur stdDeviation="8"/>
+          </filter>
+          <path id="lid" d="M-152-8-9-79.5Q0-84 9-79.5L152-8Q168 0 152 8L9 79.5Q0 84-9 79.5L-152 8Q-168 0-152-8Z"/>
+          <clipPath id="case-top"><use href="#lid"/></clipPath>
+          <path id="enclosure" d="M-160 0v46q0 4 8 8L-9 125.5Q0 130 9 125.5L152 54q8-4 8-8V0"/>
+          <g id="vents" stroke-width="3.6">
+            <path d="M0 0v20M7 0v20M14 0v20M21 0v20M28 0v20M35 0v20M42 0v20M49 0v20"/>
+          </g>
+          <g id="hardware">
+            <path d="M0 83v44" stroke-width="1" opacity=".6"/>
+            <g transform="matrix(1 .5 0 1 -160 4)">
+              <circle cx="21" cy="23" r="3.6" fill="currentColor"/>
+              <circle cx="34" cy="23" r="3.6" fill="currentColor"/>
+              <circle cx="47" cy="23" r="3.6" fill="currentColor"/>
+              <rect x="74" y="18.5" width="65" height="9" rx="3" fill="#252623"/>
+              <path d="M78 25h57" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/>
+            </g>
+            <g transform="matrix(1 -.5 0 1 0 84)">
+              <use href="#vents" x="23" y="13"/>
+              <use href="#vents" x="89" y="13"/>
+            </g>
+          </g>
+          <g id="server">
+            <use href="#enclosure" fill="url(#case)"/>
+            <path d="M6 83 158 6v40q0 4-7 7L6 125Z" fill="url(#hatching)" opacity=".28" stroke="none"/>
+            <use href="#lid" fill="#fdfdfb"/>
+            <use href="#hardware" color="#ff6028"/>
+          </g>
+          <g id="cube">
+            <path d="M-20-10 0-20 20-10V12L0 22-20 12Z" fill="currentColor"/>
+            <path d="M0 0v22l20-10v-22Z" fill="#151615" fill-opacity=".12" stroke="none"/>
+            <path d="M-20-10 0 0l20-10L0-20Z" fill="#fff" fill-opacity=".25"/>
+            <path d="M0 0v22"/>
+          </g>
+          <path id="cross" d="M-5 0H5M0-5V5"/>
+          <circle id="node" r="4.5" fill="#ff6028"/>
+        </defs>
+
+        <!-- Wiring between the stack and its four network nodes. -->
+        <rect width="580" height="480" fill="url(#grid)" mask="url(#grid-mask)" stroke="none"/>
+        <g stroke="#878781" stroke-width="1.25">
+          <use href="#cross" x="158" y="74"/><use href="#cross" x="422" y="74"/>
+          <use href="#cross" x="70" y="272"/><use href="#cross" x="510" y="228"/>
+          <use href="#cross" x="158" y="404"/><use href="#cross" x="422" y="404"/>
+        </g>
+        <g stroke-width="1.5">
+          <path stroke-dasharray="4 6" d="M290 20v418M132 110v219M448 110v219M48 137v49l127 63M488 98v68l-75 37"/>
+          <path d="m205 309-91 45-66-33v-37m101-111-35 17-66-33v-22M387 331l79 39.5 66-33V294m-113-62 111-55v-40"/>
+          <path stroke-dasharray="4 5" d="m149 253-80 40v28m332-27 87 43V220"/>
+          <use href="#node" x="48" y="284"/><use href="#node" x="530" y="137"/>
+          <use href="#node" x="488" y="220"/>
+        </g>
+        <use href="#cube" transform="translate(48 121) scale(.92)" color="#ff6028"/>
+        <use href="#cube" x="488" y="91" color="#fafaf7"/>
+        <use href="#cube" x="69" y="318" color="#fafaf7"/>
+        <use href="#cube" transform="translate(532 274) scale(.94)" color="#ff6028"/>
+
+        <!-- Three isometric server units. -->
+        <g transform="translate(290 128)">
+          <use href="#lid" y="236" fill="#2c2d28" opacity=".16" filter="url(#soft-shadow)" stroke="none"/>
+          <use href="#lid" y="231" fill="url(#hatching)" opacity=".32" stroke="none"/>
+          <g transform="translate(0 172)">
+            <use href="#server"/>
+            <g clip-path="url(#case-top)">
+              <use href="#lid" transform="translate(0 -22) scale(.94)" fill="#20211d" opacity=".16" stroke="none"/>
+            </g>
+          </g>
+          <g transform="translate(0 86)">
+            <use href="#enclosure" fill="url(#orange-case)"/>
+            <use href="#lid" fill="#ff885b"/>
+            <g clip-path="url(#case-top)">
+              <use href="#lid" transform="translate(0 -22) scale(.94)" fill="#992f0a" opacity=".23" stroke="none"/>
+            </g>
+            <use href="#hardware" color="#fff9ee"/>
+          </g>
+          <use href="#server"/>
+          <g fill="#d7d7d1" stroke-width="1.2">
+            <ellipse cx="-135" cy="0" rx="3.2" ry="1.75"/>
+            <ellipse cx="135" cy="0" rx="3.2" ry="1.75"/>
+            <ellipse cx="0" cy="-67" rx="3.2" ry="1.75"/>
+            <ellipse cx="0" cy="67" rx="3.2" ry="1.75"/>
+          </g>
+          <g transform="matrix(1 .5 -.58 .76 10 -1)" stroke-linecap="square" stroke-width="10">
+            <path d="m-38-20 27 20-27 20M1 20h37"/>
+          </g>
+        </g>
+      </svg>
+    </section>
+
+    <div class="stack">
+      <span class="stack-label">Core stack</span>
+      <ul>
+        <li>
+          <svg class="aws" viewBox="0 0 60 36" role="img" aria-label="AWS">
+            <text x="2" y="22" font-family="Arial, sans-serif" font-size="33" letter-spacing="-1.6">aws</text>
+            <path d="M2 25q21 12 49 2c-14 11-37 10-49-2Zm43-1q7-3 11-1 .5 4-4.5 9l1-6.5Z"/>
+          </svg>
+        </li>
+        <li>
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M16.2 1.5a4 4 0 0 1 3.6 0L31 7a4 4 0 0 1 2.1 2.6l2.6 11.9a4 4 0 0 1-.8 3.3l-7.7 9.4a4 4 0 0 1-3.1 1.4H11.9a4 4 0 0 1-3.1-1.4L1.1 24.8a4 4 0 0 1-.8-3.3L2.9 9.6A4 4 0 0 1 5 7Z"/>
+            <g transform="translate(18 18.7)" stroke="var(--paper)" fill="none">
+              <circle r="10.4" stroke-width="2.3"/>
+              <circle r="2.9" stroke-width="2.2"/>
+              <path id="spoke" d="M0-14V-4" stroke-width="2" stroke-linecap="round"/>
+              <use href="#spoke" transform="rotate(51.43)"/><use href="#spoke" transform="rotate(102.86)"/>
+              <use href="#spoke" transform="rotate(154.29)"/><use href="#spoke" transform="rotate(205.71)"/>
+              <use href="#spoke" transform="rotate(257.14)"/><use href="#spoke" transform="rotate(308.57)"/>
+            </g>
+          </svg>
+          Kubernetes
+        </li>
+        <li>
+          <svg class="docker" viewBox="0 0 42 32" aria-hidden="true">
+            <path d="M1 17h29c1.9 0 3.4-.4 4.4-1.1-2.1-2.3-2.3-5.3-1.4-7.9 2.6 1.2 4.4 3.1 4.6 5.4 1.4-.3 3.1 0 4.4.7-.9 2.7-3.3 4.4-6.7 4.3C32.2 27 25.4 30.5 15 30.5 5.1 30.5 1 26.2 1 17ZM3 12h4.7v4H3zm5.7 0h4.7v4H8.7zm5.7 0h4.7v4h-4.7zm5.7 0h4.7v4h-4.7zm5.7 0h4.7v4h-4.7zM8.7 7h4.7v4H8.7zm5.7 0h4.7v4h-4.7zm5.7 0h4.7v4h-4.7zm0-5h4.7v4h-4.7z"/>
+          </svg>
+          Docker
+        </li>
+        <li>
+          <svg viewBox="0 0 32 36" aria-hidden="true">
+            <path d="m0 0 10 5.8v11.4L0 11.4Zm11 6.4 10 5.8v11.4l-10-5.8ZM32 6.4l-10 5.8v11.4l10-5.8ZM11 19l10 5.8V36l-10-5.8Z"/>
+          </svg>
+          Terraform
+        </li>
+        <li>
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <circle cx="18" cy="18" r="18"/>
+            <path fill="var(--paper)" fill-rule="evenodd" d="M6.5 28 16.6 6.4c.6-1.2 2.2-1.2 2.8 0L29 26.9c.7 1.5-.8 2.8-2.2 1.7l-12.4-10L10 28Zm9.2-12.1 7.8 6.2L18 10.7Z"/>
+          </svg>
+          Ansible
+        </li>
+        <li>
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <circle cx="18" cy="18" r="18"/>
+            <path fill="var(--paper)" d="M6 20h2c-3-4 0-8-1.6-11.2 3.1 1 3 3.8 4.7 4.6-1.5-4.9 2.7-6.3 1.3-10.5 4.2 2.4 3.1 7.1 5.4 8.2 3-3.1-.8-6.8 2.4-9.2-1 4.9 6.4 7.3 4.9 12.4 1.1-1.9 2.7-3 2.5-6.2 2.6 3.5 3.2 8.4.6 11.9H30l-1.4 3H7.4Zm3 4.5h18v2H9zm4 3.5h10a5.1 5.1 0 0 1-10 0Z"/>
+          </svg>
+          Prometheus
+        </li>
+      </ul>
+    </div>
+
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-heading">
+            <h3>DevOps Engineer</h3>
+            <p class="date"><time datetime="2024">2024</time> – Present</p>
+          </div>
+          <p class="company">DotPe <span>Gurugram, Haryana</span></p>
+          <ul>
+            <li>Joined as a DevOps intern and moved into a full-time role after nine months. I now manage multiple Kubernetes clusters and GitOps deployments with Argo CD, Jenkins, and GitLab CI.</li>
+            <li>Automated infrastructure provisioning with Terraform and Ansible. Built monitoring and alerting with Prometheus, Grafana, and Alertmanager, and centralized logs with OpenSearch and Filebeat.</li>
+            <li>Built data pipelines with Airflow and Airbyte and migrated databases from Amazon RDS to self-hosted instances.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-heading">
+            <h3>Software Engineer Trainee</h3>
+            <p class="date"><time datetime="2023">2023</time> – <time datetime="2024">2024</time></p>
+          </div>
+          <p class="company">ShortHills Tech <span>Gurugram, Haryana</span></p>
+          <ul>
+            <li>Built a Python and Streamlit app that let users ask questions across multiple PDFs. Integrated the OpenAI and Google Gemini APIs to generate answers from the documents.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+          <h3>Multi-tenant GitOps</h3>
+          <p>Configured Argo CD so teams can sign in with Google and deploy from Git. Role-based permissions limit each team to its own Kubernetes namespaces.</p>
+          <ul class="tools" aria-label="Technologies"><li>Argo CD</li><li>Kubernetes</li><li>RBAC</li></ul>
+        </article>
+        <article class="project">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="19" r="3"/>
+            <path d="M6 8v8m12 0a11 11 0 0 0-6-10m0-3v4h4"/>
+          </svg>
+          <h3>Full-stack CI/CD</h3>
+          <p>Built a Jenkins pipeline that runs tests, builds Docker images, and deploys a React frontend and a Node.js API to Kubernetes.</p>
+          <ul class="tools" aria-label="Technologies"><li>Jenkins</li><li>Docker</li><li>Kubernetes</li></ul>
+        </article>
+        <article class="project">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2 12h5l3-9 4 18 3-9h5"/>
+          </svg>
+          <h3>High-availability NGINX</h3>
+          <p>Set up NGINX load balancing, health checks, and Kubernetes rolling updates to keep servers online. Tracked latency, throughput, and errors in Grafana.</p>
+          <ul class="tools" aria-label="Technologies"><li>NGINX</li><li>Prometheus</li><li>Grafana</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical skills</h2>
+      <dl class="skills">
+        <div><dt>Cloud &amp; infrastructure</dt><dd>AWS (EC2, S3, IAM, EKS), Kubernetes, Docker, Helm, Terraform, Ansible</dd></div>
+        <div><dt>CI/CD &amp; GitOps</dt><dd>Argo CD, Jenkins, GitLab CI, Git</dd></div>
+        <div><dt>Observability</dt><dd>Prometheus, Grafana, Alertmanager, CloudWatch, OpenSearch, Logstash, Filebeat</dd></div>
+        <div><dt>Systems &amp; networking</dt><dd>Linux, DNS, NGINX, load balancing, firewalls</dd></div>
+        <div><dt>Programming</dt><dd>Python, Bash, C++, Node.js, REST APIs</dd></div>
+        <div><dt>Data platforms</dt><dd>MySQL, MongoDB, ClickHouse, Snowflake, Airflow, Airbyte</dd></div>
+      </dl>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="education">
+        <div class="job-heading">
+          <h3>B.Tech. in Computer Science (AI)</h3>
+          <time class="date" datetime="2025">2025</time>
+        </div>
+        <p>G.L. Bajaj Institute of Technology and Management, Greater Noida</p>
+        <p>CGPA 8.35</p>
+        <h3 class="credentials-title">Certifications</h3>
+        <div class="credentials">
+          <a href="https://www.credly.com/badges/bf816341-5409-4f71-8162-3ce6c7ed5f52/public_url">
+            Meta Back-End Developer
+            <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+          </a>
+          <a href="https://certificate.codingninjas.com/view/4c6246f0a685badb">
+            Data Structures and Algorithms in Python
+            <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <a class="email" href="mailto:mukulj2018@gmail.com">
+        mukulj2018@gmail.com
+        <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+      </a>
+      <div class="footer-links">
+        <span>© 2026 Mukul Jain</span>
+        <a href="https://github.com/MuKuLJain07">GitHub</a>
+        <a href="https://www.linkedin.com/in/mukul-jain-412147220/">LinkedIn</a>
+        <a href="#about">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const menu = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#navigation');
+    const links = [...navigation.querySelectorAll('a')];
+    const sections = links.map(link => document.querySelector(link.hash));
+
+    function setMenu(open) {
+      menu.setAttribute('aria-expanded', open);
+      navigation.classList.toggle('is-open', open);
+    }
+
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      setMenu(open);
+      if (open) links[0].focus({ preventScroll: true });
     });
+    navigation.addEventListener('focusout', event => {
+      if (event.relatedTarget && !navigation.contains(event.relatedTarget) && event.relatedTarget !== menu) {
+        setMenu(false);
+      }
+    });
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && navigation.classList.contains('is-open')) {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+
+    function highlightSection() {
+      const bottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const active = bottom ? sections.at(-1) : sections.findLast(section =>
+        section.getBoundingClientRect().top <= window.innerHeight * 0.3
+      );
+      links.forEach((link, i) => {
+        if (sections[i] === active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    highlightSection();
+    window.addEventListener('scroll', highlightSection, { passive: true });
+    window.addEventListener('resize', highlightSection);
   </script>
-</div></main><footer class="w-full bg-[#080d14] border-t border-white/[0.06]"><div class="w-full px-margin-desktop py-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg"><div class="flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><div class="w-2 h-2 rounded-full bg-emerald-400"></div><span class="font-mono-metric-md text-mono-metric-md text-[#f1f5f9] font-semibold">Mukul Jain</span><span class="font-mono-label text-mono-label px-space-xs py-0.5 rounded bg-[#141e2e] text-slate-400 border border-white/[0.05]">v4.12-prod</span></div><p class="font-body-sm text-body-sm text-slate-400">Platform &amp; DevOps Architect · New Delhi, India · <a class="text-emerald-400 hover:text-emerald-300 hover:underline" href="mailto:mukulj2018@gmail.com">mukulj2018@gmail.com</a></p></div><div class="flex flex-col md:items-end gap-space-xs"><div class="flex items-center gap-space-md"><a class="font-mono-label text-mono-label text-slate-400 hover:text-emerald-300 transition-colors" href="https://github.com" rel="noopener" target="_blank">GITHUB</a><span class="text-slate-600">/</span><a class="font-mono-label text-mono-label text-slate-400 hover:text-emerald-300 transition-colors" href="https://linkedin.com" rel="noopener" target="_blank">LINKEDIN</a><span class="text-slate-600">/</span><a class="font-mono-label text-mono-label text-slate-400 hover:text-emerald-300 transition-colors" href="https://twitter.com" rel="noopener" target="_blank">X_TWITTER</a><span class="text-slate-600">/</span><a class="font-mono-label text-mono-label text-slate-400 hover:text-emerald-300 transition-colors" href="mailto:mukulj2018@gmail.com">EMAIL</a></div><p class="font-mono-label text-mono-label text-slate-500">© 2026 Mukul Jain. Cloud Platform &amp; DevOps Engineering Portfolio</p></div></div></footer></body></html>
+</body>
+</html>
